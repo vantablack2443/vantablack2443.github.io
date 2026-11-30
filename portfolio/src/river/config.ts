@@ -253,7 +253,7 @@ export interface DockSpec {
   side: 'far' | 'near';
 }
 
-const DOCK_CARDS = ['card-rail', 'card-orion', 'card-saardew', 'card-pagerank', 'card-2048', 'card-edge'];
+const DOCK_CARDS = ['card-docuvault', 'card-rail', 'card-orion', 'card-saardew', 'card-pagerank', 'card-2048'];
 export const DOCKS: DockSpec[] = DOCK_CARDS.map((card, i) => ({ card, x: 16 + i * 22, side: i % 2 === 0 ? 'far' : 'near' }));
 
 export const DOCK = {

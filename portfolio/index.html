@@ -254,6 +254,32 @@
         <section id="projects" aria-labelledby="projects-h">
           <h2 id="projects-h" data-i18n="sec.projects">Projects</h2>
 
+          <article id="card-docuvault" class="card">
+            <h3><span class="t">DocuVault</span><span class="sub" data-i18n="proj.docuvault.sub"> — LLM privacy gateway</span></h3>
+            <p class="stack">Python · FastAPI · PostgreSQL · Redis</p>
+            <p class="sum" data-i18n="proj.docuvault.sum">A gateway that removes personal data from prompts before they reach an AI model.</p>
+            <div class="detail">
+              <ul>
+                <li data-i18n="proj.docuvault.1">
+                  Built a gateway between business apps and AI models (Gemini, Groq): it removes names, IBANs and
+                  addresses from a request, then puts them back into the answer.
+                </li>
+                <li data-i18n="proj.docuvault.2">
+                  Detects personal data with checksum-validated patterns and spaCy; a benchmark in CI blocks
+                  changes that let more slip through.
+                </li>
+                <li data-i18n="proj.docuvault.3">
+                  PostgreSQL with a tamper-evident audit log, Redis rate limiting and caching, JWT and role-based
+                  access; packaged with Docker and a Helm chart for Kubernetes.
+                </li>
+              </ul>
+              <p class="links">
+                <a class="live" href="https://docuvault.dipubalamurugan.workers.dev" rel="noopener" data-i18n="proj.docuvault.live">Live demo</a>
+                <a href="https://github.com/vantablack2443/DocuVault" rel="noopener" aria-label="DocuVault on GitHub" data-i18n-attr="aria-label:proj.docuvault.link">GitHub</a>
+              </p>
+            </div>
+          </article>
+
           <article id="card-rail" class="card">
             <h3><span class="t">Concurrency Bahn</span><span class="sub" data-i18n="proj.rail.sub"> — Zone-parallel railway simulation</span></h3>
             <p class="stack">Rust · Threads · Message passing</p>
@@ -371,27 +397,13 @@
             </div>
           </article>
 
-          <article id="card-edge" class="card">
-            <h3><span class="t">Edge Detect</span><span class="sub" data-i18n="proj.edge.sub"> — Edge Detection in C</span></h3>
-            <p class="stack">C · Image Processing</p>
-            <p class="sum" data-i18n="proj.edge.sum">Gaussian blur, gradients, magnitude, thresholding.</p>
-            <div class="detail">
-              <ul>
-                <li data-i18n="proj.edge.1">Implemented edge-detection techniques to find object boundaries in digital images.</li>
-                <li data-i18n="proj.edge.2">Processed pixel-level image data and applied filtering operations to extract features.</li>
-                <li data-i18n="proj.edge.3">Worked with low-level memory management and performance-oriented C.</li>
-              </ul>
-              <p class="links">
-                <a href="https://github.com/vantablack2443/Edge-Detection_C" rel="noopener" data-i18n="proj.edge.link"
-                  >Edge Detection on GitHub</a
-                >
-              </p>
-            </div>
-          </article>
-
           <div id="more-projects" class="more-projects">
             <h3 data-i18n="more.title">More</h3>
             <ul>
+              <li>
+                <a href="https://github.com/vantablack2443/Edge-Detection_C" rel="noopener">Edge Detection in C</a
+                ><span data-i18n="more.edge"> — Gaussian blur, gradients, magnitude and thresholding on raw pixel data.</span>
+              </li>
               <li>
                 <a href="https://github.com/vantablack2443/django-fame-system" rel="noopener">Django Web App</a
                 ><span data-i18n="more.django">

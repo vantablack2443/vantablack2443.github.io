@@ -70,6 +70,17 @@ export const DE: Record<string, string> = {
   'exp.4': 'Python-Skripte und Plugins geschrieben, die den GIMP-Digitalisierungsworkflow automatisieren.',
 
   // projects
+  'proj.docuvault.sub': ' — Datenschutz-Gateway für LLMs',
+  'proj.docuvault.sum': 'Ein Gateway, das personenbezogene Daten aus Prompts entfernt, bevor sie ein KI-Modell erreichen.',
+  'proj.docuvault.1':
+    'Gateway zwischen Unternehmensanwendungen und KI-Modellen (Gemini, Groq) gebaut: Es entfernt Namen, IBANs und Adressen aus einer Anfrage und setzt sie danach wieder in die Antwort ein.',
+  'proj.docuvault.2':
+    'Erkennt personenbezogene Daten mit prüfsummenvalidierten Mustern und spaCy; ein Benchmark in der CI blockiert Änderungen, durch die mehr unerkannt bleibt.',
+  'proj.docuvault.3':
+    'PostgreSQL mit manipulationssicherem Audit-Log, Rate Limiting und Caching mit Redis, Zugriff über JWT und Rollen; mit Docker und einem Helm-Chart für Kubernetes paketiert.',
+  'proj.docuvault.live': 'Live-Demo',
+  'proj.docuvault.link': 'DocuVault auf GitHub',
+
   'proj.rail.sub': ' — Zonenparallele Eisenbahnsimulation',
   'proj.rail.sum': 'Teamprojekt: eine Eisenbahnsimulation, auf Threads verteilt, ohne Locks und mit derselben Ausgabe wie die sequentielle Referenz.',
   'proj.rail.1':
@@ -117,15 +128,8 @@ export const DE: Record<string, string> = {
   'proj.pagerank.3': 'Schwerpunkt auf speichereffizienten Datenstrukturen für größere Graphdatensätze.',
   'proj.pagerank.link': 'PageRank auf GitHub',
 
-  'proj.edge.sub': ' — Kantenerkennung in C',
-  'proj.edge.sum': 'Gaußscher Weichzeichner, Gradienten, Betrag, Schwellenwert.',
-  'proj.edge.1': 'Verfahren zur Kantenerkennung implementiert, um Objektgrenzen in digitalen Bildern zu finden.',
-  'proj.edge.2': 'Pixeldaten von Bildern verarbeitet und Filteroperationen angewendet, um Merkmale zu extrahieren.',
-  'proj.edge.3': 'Mit systemnaher Speicherverwaltung und performanceorientiertem C gearbeitet.',
-  'proj.edge.link': 'Kantenerkennung auf GitHub',
-
-
   'more.title': 'Weitere Projekte',
+  'more.edge': ' — Gaußscher Weichzeichner, Gradienten, Betrag und Schwellenwert auf rohen Pixeldaten.',
   'more.mips': ' — ein interaktives Spiel komplett in MIPS-Assembler: Spielzustand, Eingabe, Verzweigungen und Punktezählung.',
   'more.django':
     ' — Django-ORM-Datenbankoperationen, Anbindung einer externen REST-API, HTML/CSS-Frontend (Kursprojekt).',
